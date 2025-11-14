@@ -2,6 +2,7 @@ from django.urls import path , include
 from .views import *
 
 urlpatterns = [
-    path ('' ,PostView.as_view()),
+    path ('auth',PostView.as_view()),
+    path('<int:pk>/', PutView.as_view())
 
 ]
